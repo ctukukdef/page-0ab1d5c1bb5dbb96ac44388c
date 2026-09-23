@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ynieg.cn/sitemap.xml

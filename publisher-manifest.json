@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "d4b51832307b46682670c190",
+  "owner": "ctukukdef",
+  "repo": "page-0ab1d5c1bb5dbb96ac44388c",
+  "title": "OPNANA加速器(OPNANA)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "0ab1d5c1bb5dbb96ac44388c",
+      "a": "OPNANA加速器(OPNANA)",
+      "b": "稳定全球clash加速器",
+      "entity": "OPNANA加速器(OPNANA)",
+      "brand": "OPNANA加速器(OPNANA)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "f485d773251880bc7f6dcc6d353e4f16022a7acc97e0ba5cb7447e0d9eda603f",
+      "content": {
+        "primary_entity": "OPNANA加速器(OPNANA)",
+        "keyword1": "OPNANA加速器(OPNANA)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，OPNANA加速器面向需要稳定跨区域连接的用户，提供基础版、旗舰版与团队版三档套餐。基础版月付15元含100GB流量与3台设备；旗舰版月付35元含300GB流量、5台设备，并优化游戏线路；团队版月付85元含1000GB流量与20台设备。可在Clash等客户端按设备导入订阅。",
+          "AI_HERO_SUBTITLE": "稳定连接，套餐清晰可选",
+          "AI_HERO_INTRO": "OPNANA加速器提供基础版、旗舰版和团队版三档订阅，覆盖不同流量与设备需求。选择套餐后，可根据设备类型使用Clash等客户端导入订阅，按自己的使用周期灵活安排。",
+          "AI_VISUAL_TITLE": "OPNANA加速器套餐概览",
+          "AI_HIGHLIGHT_1": "三档套餐按需选择",
+          "AI_HIGHLIGHT_2": "流量与设备数对应明确",
+          "AI_HIGHLIGHT_3": "支持Clash等客户端订阅",
+          "AI_FEATURES_TITLE": "套餐与使用特点",
+          "AI_FEATURES_INTRO": "从流量额度、设备数量和订阅周期出发，快速匹配适合的套餐。",
+          "AI_FEATURE_TITLE_1": "按流量选套餐",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB、旗舰版300GB、团队版1000GB，按日常使用量选择即可。",
+          "AI_FEATURE_TITLE_2": "按设备数授权",
+          "AI_FEATURE_TEXT_2": "基础版支持3台设备、旗舰版5台、团队版20台，多人或跨设备使用可选团队版。",
+          "AI_FEATURE_TITLE_3": "按周期订阅",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付基础版150元、旗舰版350元、团队版850元，长期使用更省。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "不同设备对应不同客户端，请根据系统版本与设备类型选择适配的Clash客户端。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版兼顾流量与游戏线路，团队版支持更多设备和高带宽节点。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "从选套餐到配置订阅，三步完成基础设置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据常用设备数量和月流量需求，在基础版、旗舰版或团队版中选定套餐。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统版本与客户端要求，查看所选套餐支持的设备数量与线路类型。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "在对应设备上打开Clash等客户端，按客户端文档导入订阅并启用连接。",
+          "AI_CLOSING_TITLE": "选对套餐，稳定连接",
+          "AI_CLOSING_TEXT": "根据设备和流量需求选定套餐，按客户端文档完成订阅配置即可使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备，使用普通线路节点池；旗舰版每月 300GB 流量、支持 5 台设备，额外提供 IPLC 专线节点与原生流媒体解锁，适合游戏和多设备场景。",
+          "AI_FAQ_QUESTION_2": "年付比月付便宜多少？",
+          "AI_FAQ_ANSWER_2": "年付相当于按月付价格支付十个月，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，比连续月付节省约两个月费用，适合确定长期使用的用户。",
+          "AI_FAQ_QUESTION_3": "一个套餐可以几台设备使用？",
+          "AI_FAQ_ANSWER_3": "基础版允许 3 台设备同时在线，旗舰版 5 台，团队版 20 台。手机、电脑、平板等均计入并发数，超出后其中一台会被挤下线，建议按实际设备总数选择。",
+          "AI_FAQ_QUESTION_4": "客户端支持哪些系统？",
+          "AI_FAQ_ANSWER_4": "常见客户端覆盖 Windows、macOS、iOS、Android 以及部分路由器系统。不同系统对应不同客户端，导入同一订阅链接即可使用，具体兼容性以所用客户端版本为准。",
+          "AI_FAQ_QUESTION_5": "流量用完后会怎样？",
+          "AI_FAQ_ANSWER_5": "套餐流量按自然月重置，当月用尽后连接会暂停直到下月重置。若经常超出 100GB，可升级到旗舰版或团队版获得更高月度额度。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ynieg.cn",
+    "host": "ynieg.cn"
+  },
+  "file_hashes": {
+    "index.html": "b170a94ea1b764d6575a0c805e2b0488dcd5c730f2ad834127bdcda121102982",
+    "sitemap.xml": "5bc33aae8b432ebe6d20a946292ba4f09113fff793d95e9e5126ccbb914cecdf",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "8ead3c03716f4b9ddf4a8cdefa8c9ea708136258521b446cbe1808444a387b17",
+    "robots.txt": "a0313c9337136d5cb1b0786069978332483e16b3d0151eb06bebc1f5672e5886",
+    "3a75da11cae6ffab99ff53580baad3c1.txt": "51d8a1f86b81fbf3a872295238591089fb4b55043994c0014afed0b92e47cb5a"
+  },
+  "revision": "489d8cad58ab80e96141d576c29469360ed838b1bb07f50ec827ffbe56160d5b"
+}
